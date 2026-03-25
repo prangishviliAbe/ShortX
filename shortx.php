@@ -2,7 +2,7 @@
 /**
  * Plugin Name: ShortX Elementor Addon
  * Description: Custom Elementor Post Content widget with truncation controls.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Author: Abe Prangishvili
  * Text Domain: shortx
  * Elementor tested up to: 3.25.0

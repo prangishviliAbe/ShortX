@@ -141,6 +141,72 @@ class ShortX_Post_Content extends \Elementor\Widget_Base {
 			]
 		);
 
+		$this->add_responsive_control(
+			'text_align',
+			[
+				'label' => esc_html__( 'Alignment', 'shortx' ),
+				'type' => \Elementor\Controls_Manager::CHOOSE,
+				'options' => [
+					'left' => [
+						'title' => esc_html__( 'Left', 'shortx' ),
+						'icon' => 'eicon-text-align-left',
+					],
+					'center' => [
+						'title' => esc_html__( 'Center', 'shortx' ),
+						'icon' => 'eicon-text-align-center',
+					],
+					'right' => [
+						'title' => esc_html__( 'Right', 'shortx' ),
+						'icon' => 'eicon-text-align-right',
+					],
+					'justify' => [
+						'title' => esc_html__( 'Justify', 'shortx' ),
+						'icon' => 'eicon-text-align-justify',
+					],
+				],
+				'selectors' => [
+					'{{WRAPPER}} .shortx-post-content' => 'text-align: {{VALUE}};',
+				],
+			]
+		);
+
+		$this->add_control(
+			'text_justify_type',
+			[
+				'label' => esc_html__( 'Text Justify (Distribution)', 'shortx' ),
+				'type' => \Elementor\Controls_Manager::SELECT,
+				'options' => [
+					'' => esc_html__( 'Default', 'shortx' ),
+					'inter-word' => esc_html__( 'Inter-Word', 'shortx' ),
+					'inter-character' => esc_html__( 'Inter-Character', 'shortx' ),
+					'auto' => esc_html__( 'Auto', 'shortx' ),
+				],
+				'condition' => [
+					'text_align' => 'justify',
+				],
+				'selectors' => [
+					'{{WRAPPER}} .shortx-post-content' => 'text-justify: {{VALUE}};',
+				],
+			]
+		);
+
+		$this->add_control(
+			'text_hyphens',
+			[
+				'label' => esc_html__( 'Hyphens', 'shortx' ),
+				'type' => \Elementor\Controls_Manager::SELECT,
+				'options' => [
+					'' => esc_html__( 'None', 'shortx' ),
+					'auto' => esc_html__( 'Auto', 'shortx' ),
+					'manual' => esc_html__( 'Manual', 'shortx' ),
+				],
+				'description' => esc_html__( 'Useful for better text distribution when justified.', 'shortx' ),
+				'selectors' => [
+					'{{WRAPPER}} .shortx-post-content' => '-webkit-hyphens: {{VALUE}}; -moz-hyphens: {{VALUE}}; -ms-hyphens: {{VALUE}}; hyphens: {{VALUE}};',
+				],
+			]
+		);
+
 		$this->end_controls_section();
 
 	}

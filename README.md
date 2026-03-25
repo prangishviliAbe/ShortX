@@ -8,6 +8,7 @@ ShortX is a custom Elementor widget designed to give you precise control over yo
 -   **Line Limiting**: Limit the number of visible lines using CSS line-clamp (visual truncation).
 -   **Ellipsis Support**: Automatically adds `...` when text is truncated.
 -   **Style Controls**: Full typography, color, and text shadow controls via Elementor's Style tab.
+-   **Advanced Text Distribution**: Includes dedicated Text Justify (inter-word, inter-character, etc.) and Hyphens controls for precise text alignment when using `justify`.
 -   **Lightweight**: Minimal code, optimized for performance.
 
 ## Installation
@@ -25,6 +26,9 @@ ShortX is a custom Elementor widget designed to give you precise control over yo
     -   Set **Line Count** to limit by lines (e.g., 3).
 3.  In the **Style** tab:
     -   Customize typography, text color, and text shadow.
+    -   Set **Alignment** to *Justify* to reveal advanced text distribution controls.
+    -   Control **Text Justify (Distribution)** to define spacing (inter-word, inter-character, auto).
+    -   Enable **Hyphens** to automatically hyphenate words for a cleaner justified look.
 
 ## Author
 
